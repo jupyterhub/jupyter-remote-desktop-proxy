@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/base-notebook:2026-09-01
+FROM quay.io/jupyter/base-notebook:2026-11-30
 
 USER root
 
